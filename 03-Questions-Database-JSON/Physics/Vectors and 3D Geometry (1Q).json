@@ -1,0 +1,24 @@
+[
+  {
+    "id": 432,
+    "subject": "Physics",
+    "chapter": "Vectors and 3D Geometry",
+    "topic": "Torque Vector",
+    "difficulty": "Easy",
+    "type": "MCQ",
+    "year": 2025,
+    "shift": "22 Jan Shift 2",
+    "question_text": "The torque due to the force $(2\\hat{i} + \\hat{j} + 2\\hat{k})$ about the origin, acting on a particle whose position vector is $(\\hat{i} + \\hat{j} + \\hat{k})$, would be:",
+    "options_json": "[\"$\\\\hat{i} - \\\\hat{k}$\",\"$\\\\hat{i} + \\\\hat{k}$\",\"$\\\\hat{j} + \\\\hat{k}$\",\"$\\\\hat{i} - \\\\hat{j} + \\\\hat{k}$\"]",
+    "correct_answer": "0",
+    "solution_steps": "1. $\\vec{\\tau} = (\\hat{i} + \\hat{j} + \\hat{k}) \\times (2\\hat{i} + \\hat{j} + 2\\hat{k})$.\n2. $= \\hat{i}(2 - 1) - \\hat{j}(2 - 2) + \\hat{k}(1 - 2) = \\hat{i} - \\hat{k}$.",
+    "formula_hint": "$\\vec{\\tau} = \\vec{r} \\times \\vec{F}$",
+    "source": "JEE Main 2025 PYQ (22 Jan Shift 2)",
+    "options": [
+      "$\\hat{i} - \\hat{k}$",
+      "$\\hat{i} + \\hat{k}$",
+      "$\\hat{j} + \\hat{k}$",
+      "$\\hat{i} - \\hat{j} + \\hat{k}$"
+    ]
+  }
+]
